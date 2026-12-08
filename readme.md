@@ -170,7 +170,7 @@ Used for:
 
 # ⚙️ How wav. Workks
 
-The basic applicationnn flow lookks like this:
+The basic application flow looks like this:
 
 ```mermaid
 flowchart TD
