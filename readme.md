@@ -163,7 +163,7 @@ Used for:
 * Audio control
 * Playlist interaction
 * Event handling
-* Dynamic song rendering
+* Dynamic song renderingg
 * Fetching music files from library
 
 ---
