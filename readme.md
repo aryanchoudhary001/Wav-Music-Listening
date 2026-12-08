@@ -162,7 +162,7 @@ Used for:
 * DOM manipulation
 * Audio control
 * Playlist interaction
-* Event handlin
+* Event handling
 * Dynamic song rendering
 * Fetching music files from library
 
