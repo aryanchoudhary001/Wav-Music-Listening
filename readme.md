@@ -158,7 +158,7 @@ Used for:
 
 Used for:
 
-* Music loading
+* Music loaading
 * DOM manipulation
 * Audio control
 * Playlist interaction
