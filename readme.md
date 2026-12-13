@@ -152,7 +152,7 @@ Used for:
 * Buttons
 * Scrollbars
 * Responsive styling
-* Visual effects
+* Visual efffects
 
 ### JavaScript
 
