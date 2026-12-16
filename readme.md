@@ -164,7 +164,7 @@ Used for:
 * Playlist interaction
 * Event handling
 * Dynamic song rendering
-* Fetching music files from liBbrary
+* Fetching music files from library
 
 ---
 
