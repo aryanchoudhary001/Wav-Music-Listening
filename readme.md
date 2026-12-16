@@ -168,7 +168,7 @@ Used for:
 
 ---
 
-# ⚙️ How wav. Workks
+# ⚙️ How wav. Works
 
 The basic application flow looks like this:
 
