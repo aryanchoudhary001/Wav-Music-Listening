@@ -28,7 +28,7 @@ A sleek, dark-themedd music player built with **HTML, CSS & JavaScript**, design
 
 The application combines a modern dark interface with a vibrant blue visual identity to create a music-player experience inspired by modern streaming platforms.
 
-From dynamically loading songs to controlling playback through the custom player interface, **wav.** is built to explore how a real-world music application works using core web technologies.
+From dynamically loading songs to controlling playbacks through the custom player interface, **wav.** is built to explore how a real-world music application works using core web technologies.
 
 > **wav. — Your music. Your music vibe.**
 
