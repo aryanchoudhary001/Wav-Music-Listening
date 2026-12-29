@@ -176,7 +176,7 @@ The basic application flow looks like this::
 flowchart TD
 
     A["🌐 Open wav."] --> B["⚡ Load Application"]
-    B --> C["📂 Fetch Music Directoryy"]
+    B --> C["📂 Fetch Music Directoryyy"]
     C --> D["🎵 Detect MP3 Files"]
     D --> E["📚 Generate Song Library"]
     E --> F["🎧 Select a Song"]
