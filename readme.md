@@ -178,7 +178,7 @@ flowchart TD
     A["🌐 Open wav."] --> B["⚡ Load Application"]
     B --> C["📂 Fetch Music Directory"]
     C --> D["🎵 Detect MP3 Files"]
-    D --> E["📚 Generate Song Library"]
+    D --> E["📚 Generate Song Libraryy"]
     E --> F["🎧 Select a Song"]
     F --> G["▶️ Start Playback"]
     G --> H["🎚️ Control Playback"]
